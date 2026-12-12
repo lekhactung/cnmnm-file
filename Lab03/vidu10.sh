@@ -1,7 +1,7 @@
 #!/bin/bash
 
-user=$(whoami)
-computer_name=$(cat /etc/hostname)
+user=$USER
+computer_name=$HOSTNAME
 
 echo "Xin chào $user"
 echo "Bạn đang sử dụng máy tính $computer_name"

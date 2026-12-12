@@ -4,7 +4,7 @@ read -p "Nhập n: " n
 
 sum=0
 
-for ((i=0; i<=n; i++))
+for i in $(seq 1 $n)
 do
   ((sum+=i))
 done
